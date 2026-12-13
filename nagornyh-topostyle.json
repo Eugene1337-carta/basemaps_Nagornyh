@@ -1,7 +1,10 @@
 {
   "version": 8,
-  "name": "Topostyle",
-  "metadata": {},
+  "name": "topostyle",
+  "metadata": {
+    "author": "евгений нагорных",
+    "about": "генерализованный стиль векторной картографической подложки с контрастной палитрой, предназначенный для снижения визуального шума и визуализации тематических слоёв."
+  },
   "sources": {
     "carto": {
       "type": "vector",
@@ -275,5 +278,5 @@
     }
   ],
   "id": "terracotta-blueprint",
-  "owner": "Custom"
+  "owner": "custom"
 }
